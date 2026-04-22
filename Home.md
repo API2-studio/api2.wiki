@@ -1,1 +1,1 @@
-Welcome to the api2 wiki!
+Welcome to the api2 docs!
