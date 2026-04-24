@@ -1,5 +1,7 @@
-Welcome to the api2 docs.
+Welcome to the API2 Wiki.
 
+Pull the repo 'API2', it comes with boilerplate docker config to run it in docker compose.
+ 
 Here are the instructions for setting up your instance, 
 
 Required secrets/ Folder
